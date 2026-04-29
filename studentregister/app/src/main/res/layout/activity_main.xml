@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#FFFFFF">
+
+        <!-- ================= FRAME LAYOUT (TITLE) ================= -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student Registration Form"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <!-- ================= TABLE LAYOUT (FORM) ================= -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1"
+            android:layout_marginTop="20dp">
+
+            <TableRow>
+                <TextView android:text="Name"/>
+                <EditText
+                    android:id="@+id/etName"
+                    android:hint="Enter Name"/>
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Email"/>
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:hint="Enter Email"
+                    android:inputType="textEmailAddress"/>
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Roll No"/>
+                <EditText
+                    android:id="@+id/etRoll"
+                    android:hint="Enter Roll"
+                    android:inputType="number"/>
+            </TableRow>
+        </TableLayout>
+
+        <!-- ================= RELATIVE LAYOUT (GENDER) ================= -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:id="@+id/txtGender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gender"/>
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Male"
+                android:layout_below="@id/txtGender"/>
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female"
+                android:layout_below="@id/txtGender"
+                android:layout_toEndOf="@id/rbMale"
+                android:layout_marginStart="20dp"/>
+        </RelativeLayout>
+
+        <!-- ================= LINEAR LAYOUT (BUTTON) ================= -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
